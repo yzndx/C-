@@ -1,0 +1,31 @@
+# 截图文件（太大，不上传）
+错题截图/
+
+# 编译产物
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.log
+*.ilk
+*.pch
+*.res
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.ncb
+*.suo
+*.aps
+
+# VS Code
+.vscode/
+
+# Claude
+.claude/
+
+# 资料PDF（版权）
+资料/
